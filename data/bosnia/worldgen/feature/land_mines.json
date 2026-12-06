@@ -1,0 +1,18 @@
+{
+    "type": "minecraft:template",
+    "processors": "bosnia:ignore_air",
+    "templates": [
+        {
+            "data": {
+                "id": "bosnia:land_mines/land_mine"
+            },
+            "weight": 4
+        },
+        {
+            "data": {
+                "id": "bosnia:land_mines/land_mine_evil"
+            },
+            "weight": 1
+        }
+    ]
+}

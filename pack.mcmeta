@@ -15,7 +15,7 @@
       {"text":"NOT","bold":true,"color":"dark_red"},
       {"text":" for everyone","color":"aqua"}
     ],
-    "min_format": [88, 1],
-    "max_format": [94, 1]
+    "min_format": [121, 0],
+    "max_format": [121, 0]
   }
 }
